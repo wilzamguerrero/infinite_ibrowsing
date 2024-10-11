@@ -2,7 +2,7 @@ import launch
 import os
 import pkg_resources
 
-req_file = os.path.join(os.path.dirname(os.path.realpath(__file__)), "requirements.txt")
+req_file = os.path.join(os.path.dirname(os.path.realpath(__file__)), "requirementsi.txt")
 
 def dist2package(dist: str):
     return ({
